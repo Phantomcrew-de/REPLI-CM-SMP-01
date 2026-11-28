@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="REPLI CM SMP-01 by Phantomcrew – automatischer Multisampler für macOS, Windows und Linux.">
+<title>REPLI CM SMP-01 – Download</title>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="download.css">
+</head>
+<body>
+<header class="top">
+  <a class="top-brand" href="#"><img src="../assets/logo-sm.png" alt="REPLI CM SMP-01 – Phantomcrew"></a>
+  <nav>
+    <a href="#downloads" data-t="nav.downloads">Downloads</a>
+    <a href="#features" data-t="nav.features">Funktionen</a>
+    <a href="#security" data-t="nav.security">Sicherheit</a>
+    <a class="btn-ghost" href="../index.html" data-t="nav.web">Im Browser starten</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <img class="hero-logo" src="../assets/logo.png" alt="REPLI CM SMP-01 – Phantomcrew">
+      <h1 data-t="hero.title">Echte Instrumente. Automatisch gesampelt.</h1>
+      <p class="lead" data-t="hero.lead">Spiel einfach – REPLI CM erkennt jeden Ton, Tonhöhe und Anschlagsdynamik, benennt und sortiert die Samples nach Qualität und exportiert fertige Instrumente für deine DAW.</p>
+      <div class="cta">
+        <a class="btn-primary" id="primaryDl" href="#downloads"><span class="os-ico" id="primaryIco"></span><span id="primaryLabel" data-t="hero.cta">Herunterladen</span></a>
+        <span class="cta-sub" id="primarySub"></span>
+      </div>
+      <p class="small"><span data-t="hero.version">Version</span> <span id="ver"></span> · <span data-t="hero.free">Läuft komplett offline · keine Konten · kein Tracking</span></p>
+    </div>
+    <div class="hero-art"><img src="../assets/icon-512.png" alt="" width="360" height="360"></div>
+  </section>
+
+  <section id="downloads" class="section">
+    <h2 data-t="dl.title">Download für dein System</h2>
+    <div class="cards">
+      <article class="card" data-os="mac">
+        <div class="card-head"><span class="os-ico mac"></span><h3>macOS</h3></div>
+        <p class="req" data-t="dl.mac.req">macOS 12 Monterey oder neuer</p>
+        <a class="btn-dl" id="dlMacArm"><span data-t="dl.mac.arm">Apple Silicon (M1–M5)</span><small>.dmg</small></a>
+        <a class="btn-dl alt" id="dlMacIntel"><span data-t="dl.mac.intel">Intel</span><small>.dmg</small></a>
+        <p class="note" data-t="dl.mac.note">DMG öffnen, App in „Programme“ ziehen. Beim ersten Start Mikrofon-Zugriff erlauben.</p>
+      </article>
+      <article class="card" data-os="win">
+        <div class="card-head"><span class="os-ico win"></span><h3>Windows</h3></div>
+        <p class="req" data-t="dl.win.req">Windows 10 / 11 (64 Bit)</p>
+        <a class="btn-dl" id="dlWinSetup"><span data-t="dl.win.setup">Installer</span><small>.exe</small></a>
+        <a class="btn-dl alt" id="dlWinPortable"><span data-t="dl.win.portable">Portable (ohne Installation)</span><small>.exe</small></a>
+        <p class="note" data-t="dl.win.note">Erscheint „Der Computer wurde durch Windows geschützt“: „Weitere Informationen“ → „Trotzdem ausführen“ (bis zur Code-Signierung).</p>
+      </article>
+      <article class="card" data-os="linux">
+        <div class="card-head"><span class="os-ico linux"></span><h3>Linux</h3></div>
+        <p class="req" data-t="dl.linux.req">AppImage – läuft auf den meisten Distributionen</p>
+        <a class="btn-dl" id="dlLinuxX64"><span>x86_64</span><small>.AppImage</small></a>
+        <a class="btn-dl alt" id="dlLinuxArm"><span>ARM64</span><small>.AppImage</small></a>
+        <p class="note" data-t="dl.linux.note">Ausführbar machen: chmod +x REPLI-CM-SMP-01-*.AppImage – dann per Doppelklick starten.</p>
+      </article>
+    </div>
+    <p class="checks"><span data-t="dl.checks">Integrität prüfen:</span> <a id="dlSums">SHA256SUMS.txt</a> <code>sha256sum -c SHA256SUMS.txt</code></p>
+    <p class="web-hint"><span data-t="dl.web">Lieber ohne Installation?</span> <a href="../index.html" data-t="dl.webLink">Web-Version im Browser starten →</a></p>
+  </section>
+
+  <section id="features" class="section">
+    <h2 data-t="feat.title">Was REPLI CM kann</h2>
+    <div class="features">
+      <div class="feat"><b data-t="feat.1.t">Automatische Erkennung</b><p data-t="feat.1.d">Jeder Anschlag wird ausgeschnitten, Tonhöhe (YIN) und Velocity werden erkannt – auch Neuanschläge in klingende Töne.</p></div>
+      <div class="feat"><b data-t="feat.2.t">Gestimmt &amp; ungestimmt</b><p data-t="feat.2.d">Original behalten oder per Varispeed exakt auf den Halbton ziehen. Drums landen auf Ziel-Pads.</p></div>
+      <div class="feat"><b data-t="feat.3.t">Qualitäts-Ranking</b><p data-t="feat.3.d">Rauschabstand, Clipping, Tonhöhenstabilität und Ausklang ergeben eine Note – rr1 ist immer der beste Take.</p></div>
+      <div class="feat"><b data-t="feat.4.t">Lücken füllen</b><p data-t="feat.4.d">Fehlende Töne werden aus Nachbartönen gerendert – optional mit analogem Tape-LFO.</p></div>
+      <div class="feat"><b data-t="feat.5.t">18 Instrument-Presets</b><p data-t="feat.5.d">Klavier, Gitarre, Bass, Streicher, Bläser, Akkordeon, Stimme, Kalimba, Xylophon, Drums, RND FX Perc …</p></div>
+      <div class="feat"><b data-t="feat.6.t">Export für jede DAW</b><p data-t="feat.6.d">SFZ, SoundFont 2, Logic/GarageBand (EXS), Cubase/HALion, FL Studio, Reason 5–14 (NN-XT), Ardour, Ableton Live.</p></div>
+    </div>
+    <div class="daws">
+      <span>Ableton Live</span><span>Logic Pro</span><span>GarageBand</span><span>Cubase</span><span>FL Studio</span><span>Reason</span><span>Ardour</span><span>Bitwig</span><span>Studio One</span><span>Reaper</span>
+    </div>
+  </section>
+
+  <section id="security" class="section">
+    <h2 data-t="sec.title">Sicher &amp; privat</h2>
+    <ul class="checklist">
+      <li data-t="sec.1">100 % lokal – keine Server, keine Cookies, kein Tracking, keine automatischen Updates im Hintergrund.</li>
+      <li data-t="sec.2">Desktop-App mit gehärtetem Chromium: Sandbox, Context Isolation, kein Node.js im Fenster, strikte CSP.</li>
+      <li data-t="sec.3">Mikrofon und MIDI nur nach deiner Zustimmung; Projektdateien optional AES-256-verschlüsselt.</li>
+      <li data-t="sec.4">Geprüft nach OWASP Top 10:2025, ASVS 5.0, NIST SSDF und DSGVO Art. 25/32 – mit SBOM und Prüfsummen.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <img src="../assets/favicon.png" alt="" width="20" height="20">
+  <span>REPLI CM SMP-01 · by Phantomcrew</span>
+  <span class="sep">·</span>
+  <a href="../index.html" data-t="nav.web">Im Browser starten</a>
+</footer>
+
+<script type="module" src="download.js"></script>
+</body>
+</html>

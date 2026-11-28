@@ -1,0 +1,133 @@
+/* ===== Rack: Download-Hinweis, Topbar, Panels, Schrauben, LCDs ===== */
+
+/* Download-Hinweis (nur Web-Version) */
+.dl-banner {
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  height: 30px; padding: 0 12px;
+  background: linear-gradient(90deg, #1a1206, #2a1a08 30%, #2a1a08 70%, #1a1206);
+  border-bottom: 1px solid #000;
+  color: #ffd8b0; font-size: 12px;
+  box-shadow: inset 0 -1px 0 rgba(255,138,31,.35);
+}
+.dl-banner-icon { width: 14px; height: 14px; background: url("../assets/favicon.png") center / contain no-repeat; }
+.dl-banner-link {
+  color: #1b1006; background: linear-gradient(#ffa54d, #e8731a); border: 1px solid #000; border-radius: 4px;
+  padding: 2px 10px; font-weight: 700; text-decoration: none; box-shadow: 0 0 10px rgba(255,138,31,.35);
+}
+.dl-banner-link:hover { background: linear-gradient(#ffb76b, #f2811f); }
+.dl-banner-close { background: none; border: 0; color: #a98a6a; font-size: 16px; cursor: pointer; padding: 0 4px; }
+.dl-banner-close:hover { color: #fff; }
+body.desktop .dl-banner, body.no-banner .dl-banner { display: none; }
+
+/* Topbar */
+.topbar {
+  display: flex; align-items: center; gap: 10px;
+  padding: 0 12px;
+  background:
+    linear-gradient(rgba(255,255,255,.06), rgba(0,0,0,.25)),
+    url("../assets/tex-brushed.jpg") center / cover;
+  border-bottom: 1px solid #000;
+  box-shadow: inset 0 1px 0 var(--bevel-hi), 0 3px 10px rgba(0,0,0,.6);
+  position: relative;
+  z-index: 2;
+}
+.topbar::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(255,138,31,.75) 12%, rgba(255,138,31,.15) 40%, transparent 70%, rgba(139,224,78,.35) 92%, transparent);
+}
+.brand { background: none; border: 0; padding: 0; cursor: pointer; display: flex; align-items: center; height: 100%; margin-right: 4px; }
+.brand-logo { height: 48px; width: auto; filter: drop-shadow(0 2px 4px rgba(0,0,0,.6)); }
+.brand:hover .brand-logo { filter: drop-shadow(0 0 8px rgba(255,138,31,.35)) drop-shadow(0 2px 4px rgba(0,0,0,.6)); }
+
+.tb-group { display: flex; gap: 4px; }
+
+.lcd {
+  background: radial-gradient(ellipse at 50% 0%, #0f1e14, var(--lcd-bg) 70%);
+  border: 1px solid #000;
+  border-radius: 4px;
+  box-shadow: inset 0 2px 8px rgba(0,0,0,.95), inset 0 0 0 1px rgba(139,224,78,.06), 0 1px 0 var(--bevel-hi);
+  color: var(--lcd);
+  font-family: var(--mono);
+  text-shadow: 0 0 6px rgba(156,245,122,.4);
+}
+
+.lcd-name { display: flex; align-items: center; gap: 6px; padding: 3px 8px; height: 32px; }
+.lcd-name label { font-size: 9px; color: var(--lcd-dim); letter-spacing: 1.5px; }
+.lcd-name input { background: transparent; border: 0; outline: 0; width: 170px; font: 13px var(--mono); color: var(--lcd); text-shadow: inherit; }
+
+.lcd-status { flex: 1; height: 32px; padding: 0 10px; display: flex; align-items: center; gap: 8px; overflow: hidden; white-space: nowrap; font-size: 12px; }
+.status-led { width: 7px; height: 7px; border-radius: 50%; background: var(--lcd); box-shadow: 0 0 6px var(--lcd); flex-shrink: 0; }
+.lcd-status.warn { color: var(--warn); text-shadow: 0 0 6px rgba(255,180,59,.4); }
+.lcd-status.warn .status-led { background: var(--warn); box-shadow: 0 0 6px var(--warn); }
+.lcd-status.error { color: var(--bad); text-shadow: 0 0 6px rgba(255,90,74,.4); }
+.lcd-status.error .status-led { background: var(--bad); box-shadow: 0 0 8px var(--bad); }
+#statusText { overflow: hidden; text-overflow: ellipsis; }
+
+/* --- Panel (Rack-Modul) --- */
+.panel {
+  background:
+    linear-gradient(rgba(255,255,255,.035), rgba(0,0,0,.18)),
+    url("../assets/tex-brushed.jpg") center / 900px auto,
+    var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: inset 0 1px 0 var(--bevel-hi), inset 0 -1px 0 var(--bevel-lo), 0 4px 10px rgba(0,0,0,.55);
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  position: relative;
+}
+.panel.accent::before {      /* orangefarbene Kante wie auf dem Logo-Schild */
+  content: ''; position: absolute; left: -1px; top: 10px; bottom: 10px; width: 3px;
+  border-radius: 2px; background: linear-gradient(var(--accent), rgba(255,138,31,.15));
+  box-shadow: 0 0 8px rgba(255,138,31,.45);
+}
+
+.panel-head {
+  display: flex; align-items: center; gap: 7px;
+  height: 25px; padding: 0 7px;
+  border-bottom: 1px solid #000;
+  background: linear-gradient(#3d4349, #282c31 55%, #22262a);
+  border-radius: var(--radius) var(--radius) 0 0;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 rgba(255,255,255,.04);
+}
+.panel-title { flex: 1; font-weight: 700; font-size: 10px; letter-spacing: 2.2px; color: #e3e6ea; text-shadow: 0 1px 0 #000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.panel-tools { display: flex; gap: 4px; align-items: center; }
+.stripes {
+  width: 22px; height: 11px; flex-shrink: 0;
+  background: repeating-linear-gradient(115deg, var(--accent) 0 3px, transparent 3px 6px);
+  filter: drop-shadow(0 0 3px rgba(255,138,31,.6));
+}
+
+.screw {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #a3a9b1, #555b62 55%, #25282c);
+  box-shadow: 0 1px 0 rgba(255,255,255,.08), inset 0 0 0 1px rgba(0,0,0,.55), 0 0 0 1px rgba(0,0,0,.35);
+  position: relative; flex-shrink: 0;
+}
+.screw::after { content: ''; position: absolute; left: 1px; right: 1px; top: 4px; height: 1.5px; background: #1e2124; transform: rotate(35deg); }
+
+.panel-body { padding: 9px; display: flex; flex-direction: column; gap: 9px; min-height: 0; }
+
+.section-label {
+  font-size: 9px; letter-spacing: 1.8px; color: var(--label); text-transform: uppercase;
+  display: flex; align-items: center; gap: 6px;
+}
+.section-label::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(255,255,255,.12), transparent); }
+
+.row { display: flex; gap: 6px; align-items: center; }
+.row.wrap { flex-wrap: wrap; }
+.row.spread { justify-content: space-between; }
+.row.knobs { justify-content: space-around; align-items: flex-start; }
+.field { display: flex; flex-direction: column; gap: 3px; flex: 1; min-width: 0; }
+.field > label { font-size: 9px; color: var(--label); letter-spacing: 1px; text-transform: uppercase; }
+
+.hint { font-size: 10px; color: var(--text-dim); line-height: 1.45; }
+
+/* --- Footer / Klaviatur --- */
+.keys { display: grid; grid-template-columns: 250px 1fr; gap: 8px; padding: 0 8px 8px; min-height: 0; }
+
+/* --- Overlay --- */
+.overlay { position: fixed; inset: 0; background: rgba(0,0,0,.6); backdrop-filter: blur(3px); display: flex; align-items: center; justify-content: center; z-index: 50; }
+.overlay-box { width: 400px; }
+.overlay-text { font-family: var(--mono); color: var(--lcd); font-size: 11px; min-height: 14px; }

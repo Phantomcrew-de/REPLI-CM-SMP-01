@@ -1,0 +1,75 @@
+/* ===== REPLI CM SMP-01 – Basis: Farben, Typo, Layout ===== */
+:root {
+  --bg: #0e1011;
+  --panel: #23272a;
+  --panel-hi: #30353a;
+  --panel-lo: #181b1d;
+  --line: #070809;
+  --bevel-hi: rgba(255, 255, 255, .09);
+  --bevel-lo: rgba(0, 0, 0, .65);
+  --text: #cfd3d8;
+  --text-dim: #7d848c;
+  --label: #9aa2ab;
+  --accent: #ff8a1f;
+  --accent-hi: #ffb067;
+  --accent-dim: #6b3a10;
+  --green: #8be04e;
+  --lcd-bg: #08110c;
+  --lcd: #9cf57a;
+  --lcd-dim: #355a2a;
+  --ok: #7ad84a;
+  --warn: #ffb43b;
+  --bad: #ff5a4a;
+  --rec: #7ad84a;
+  --interp: #ffb43b;
+  --font: "Segoe UI", "SF Pro Text", -apple-system, Tahoma, Verdana, "DejaVu Sans", sans-serif;
+  --mono: "SF Mono", Consolas, "Lucida Console", "DejaVu Sans Mono", monospace;
+  --radius: 6px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #0b0d0e url("../assets/tex-dark.jpg") center / cover fixed;
+  color: var(--text);
+  font: 11px/1.35 var(--font);
+  user-select: none;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+button, select, input { font: inherit; color: inherit; }
+
+#app {
+  display: grid;
+  grid-template-rows: auto 60px 1fr 160px;
+  height: 100vh;
+  min-width: 1180px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 296px 1fr 296px;
+  gap: 8px;
+  padding: 8px;
+  min-height: 0;
+}
+
+.col { display: flex; flex-direction: column; gap: 8px; min-height: 0; }
+.col-left, .col-right { overflow-y: auto; overflow-x: hidden; padding-right: 2px; }
+.col-center { min-width: 0; }
+.col-center .grow { flex: 1; min-height: 0; display: flex; }
+.col-center .grow > .panel { flex: 1; min-height: 0; }
+
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: rgba(0,0,0,.35); border-radius: 6px; }
+::-webkit-scrollbar-thumb { background: linear-gradient(90deg, #4a5056, #343a3f); border: 1px solid #0b0c0d; border-radius: 6px; }
+::-webkit-scrollbar-thumb:hover { background: linear-gradient(90deg, #5a6168, #3e444a); }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+.hidden { display: none !important; }
+.dim { color: var(--text-dim); }
+.ok { color: var(--ok); } .warn { color: var(--warn); } .bad { color: var(--bad); }
