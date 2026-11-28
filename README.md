@@ -1,8 +1,8 @@
-# REPLI CM SMP-01
-
 <p align="center">
   <a href="https://github.com/Phantomcrew-de/REPLI-CM-SMP-01"><img src="docs/images/logo.png" alt="Phantomcrew REPLI CM SMP-01" width="850"></a>
 </p>
+
+# REPLI CM SMP-01
 
 <p align="center">
   <a href="https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases"><img src="https://img.shields.io/badge/Download-GitHub%20Releases-ff8800?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"></a>
@@ -17,121 +17,110 @@
   <img src="https://img.shields.io/badge/Web%20Audio-API-555555" alt="Web Audio API">
 </p>
 
-REPLI CM SMP-01 ist ein automatischer Multisampler für akustische Instrumente.
+REPLI CM SMP-01 is an automatic multisampler for acoustic instruments.
 
-* **Automatik**: Spiel einfach. Jeder Ton wird erkannt, mit Tonhöhe und Anschlagsdynamik. Er wird
-  sauber benannt, nach Qualität sortiert und als fertiges Instrument für deine DAW exportiert.
-* **Varianten**: Web-Version im Browser und Desktop-App für macOS, Windows und Linux (Electron).
-* **Sprache**: Deutsch und Englisch, je nach Sprache des Browsers bzw. Systems. Erzwingen lässt sie
-  sich mit `?lang=de` bzw. `?lang=en`.
+* **Automatic sampling**: Simply play. Each note is detected, including pitch and velocity, then named, sorted by quality and exported as a ready-to-use instrument for your DAW.
+* **Versions**: Browser-based web version and desktop app for macOS, Windows and Linux (Electron).
+* **Language**: German and English, based on the browser or system language. Override with `?lang=de` or `?lang=en`.
 
-## Desktop-App herunterladen
+## Download the Desktop App
 
-<img src="docs/images/app-icon.png" alt="REPLI CM App-Icon" width="96" align="right">
+<img src="docs/images/app-icon.png" alt="REPLI CM App Icon" width="96" align="right">
 
-Die Desktop-App ist für macOS, Windows und Linux vorgesehen. Alle veröffentlichten Versionen findest du auf der [GitHub Release-Seite](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases). Die folgenden Direktlinks verweisen auf die jeweiligen Dateien des neuesten Releases, sofern diese veröffentlicht wurden.
+The desktop app is designed for macOS, Windows and Linux. All published versions are available on the [GitHub Releases page](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases). The direct links below point to the respective assets of the latest release, provided they have been published.
 
-| Plattform | Downloads |
+| Platform | Downloads |
 |---|---|
 | ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white) | [Apple Silicon (ARM64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-mac-arm64.dmg) · [Intel (x64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-mac-x64.dmg) |
 | ![Windows](https://img.shields.io/badge/Windows-0078D4?logo=windows&logoColor=white) | [Installer (x64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-win-x64-setup.exe) · [Portable (x64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-win-x64-portable.exe) |
 | ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) | [AppImage (x86_64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-linux-x86_64.AppImage) · [AppImage (ARM64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-linux-arm64.AppImage) |
 
-[Alle Releases und Versionshinweise](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases) · [SHA256-Prüfsummen](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/SHA256SUMS.txt)
+[All releases and release notes](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases) · [SHA256 checksums](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/SHA256SUMS.txt)
 
 ## Screenshot
 
-![REPLI CM SMP-01 – englische Benutzeroberfläche mit Recorder, Sample-Map, Sample-Liste und Keyboard](docs/images/screenshot.png)
+![REPLI CM SMP-01 – English user interface with recorder, sample map, sample list and keyboard](docs/images/screenshot.png)
 
-## Entwickler
+## Developer
 
-Entwickelt von **[Phantomcrew](https://github.com/Phantomcrew-de)**.
+Developed by **[Phantomcrew](https://github.com/Phantomcrew-de)**.
 
 **Tags:** `audio` · `multisampler` · `sampling` · `music-production` · `electron` · `javascript` · `web-audio-api` · `midi` · `sfz` · `soundfont` · `cross-platform`
 
 ---
 
-## 1. Desktop-App bauen (macOS · Windows · Linux)
+## 1. Build the Desktop App (macOS · Windows · Linux)
 
-| System | Ergebnis |
+| System | Output |
 |---|---|
 | macOS | `REPLI-CM-SMP-01-mac-arm64.dmg`, `…-mac-x64.dmg` |
-| Windows | `…-win-x64-setup.exe` (Installer), `…-win-x64-portable.exe` |
+| Windows | `…-win-x64-setup.exe` (installer), `…-win-x64-portable.exe` |
 | Linux | `…-linux-x86_64.AppImage`, `…-linux-arm64.AppImage` |
 
-**Automatisch (empfohlen):**
+**Automated build (recommended):**
 
-1. Projekt in ein GitHub-Repository legen.
-2. Einen Tag pushen:
+1. Place the project in a GitHub repository.
+2. Push a tag:
    ```
    git tag v2.0.0 && git push --tags
    ```
-3. `.github/workflows/release.yml` baut alle drei Systeme, führt die Tests aus und erstellt ein
-   GitHub-Release mit `SHA256SUMS.txt`.
+3. `.github/workflows/release.yml` builds for all three operating systems, runs the tests and creates a GitHub release with `SHA256SUMS.txt`.
 
-**Lokal** (Node.js ≥ 20):
+**Local build** (Node.js ≥ 20):
 
 ```
 npm install
-npm run app          # App direkt starten (Entwicklung)
-npm run dist         # Installer für das aktuelle Betriebssystem bauen → dist/
+npm run app          # Launch the app directly (development)
+npm run dist         # Build installers for the current operating system → dist/
 ```
 
-macOS-DMGs lassen sich nur auf einem Mac bauen. Für signierte Builds die Secrets aus `release.yml`
-hinterlegen (Apple Developer ID, Windows-Zertifikat). Ohne Signatur warnen macOS bzw. Windows beim
-ersten Start:
+macOS DMG files can only be built on a Mac. For signed builds, configure the secrets specified in `release.yml` (Apple Developer ID, Windows certificate). Without signing, macOS and Windows may display warnings on first launch:
 
-* **macOS**: Rechtsklick → Öffnen.
-* **Windows**: „Weitere Informationen“ → „Trotzdem ausführen“.
+* **macOS**: Right-click → Open (where supported by your macOS version).
+* **Windows**: More info → Run anyway.
 
-## 2. Web-Version
+## 2. Web Version
 
-| System | Start |
+| System | Launch |
 |---|---|
 | Windows | `start-windows.bat` |
 | macOS | `start-mac.command` |
 | Linux | `./start-linux.sh` |
 
-Benötigt wird Python 3. Der Server `serve.py` ist nur auf diesem Rechner erreichbar. Oben in der
-Web-Version führt ein Hinweis zur Download-Seite.
+Python 3 is required. The `serve.py` server is accessible only from the local machine. A banner at the top of the web version links to the download page.
 
-## 3. Download-Landingpage
+## 3. Download Landing Page
 
-`download/index.html` gibt es auf Deutsch und Englisch, mit OS-Erkennung, allen Downloads,
-Prüfsummen und dem Link zur Web-Version.
+`download/index.html` is available in German and English, with OS detection, all downloads, checksums and a link to the web version.
 
-* **Download-Links**: In `download/config.js` die Variable `RELEASE_BASE` auf eure Release-URL
-  setzen, z. B. `https://github.com/<owner>/<repo>/releases/latest/download/`. Die Dateinamen sind
-  versionsunabhängig, `latest` zeigt also immer auf die neueste Version.
-* **Hosting**: Für eine öffentliche Seite die Ordner `download/` und `assets/` gemeinsam hochladen,
-  dazu bei Bedarf die Web-Version (`index.html`, `css/`, `js/`), z. B. auf GitHub Pages.
+* **Download links**: In `download/config.js`, set the `RELEASE_BASE` variable to your release URL, e.g. `https://github.com/<owner>/<repo>/releases/latest/download/`. Asset filenames are version-independent, so `latest` always points to the latest release.
+* **Hosting**: For a public page, upload the `download/` and `assets/` directories together, along with the web version if needed (`index.html`, `css/`, `js/`), for example on GitHub Pages.
 
 ---
 
-## Arbeitsablauf
+## Workflow
 
-1. **Audio starten**: Soundkarte und Kanal wählen (Mono Eingang 1/2, Summe, Stereo).
-2. **Kalibrieren**: Stille, 4× leise, 4× laut.
-3. **Instrument** wählen:
+1. **Start audio**: Select your audio interface and channel (mono input 1/2, sum, stereo).
+2. **Calibrate**: Silence, 4× soft, 4× loud.
+3. Select an **instrument**:
 
-   | Gruppe | Presets |
+   | Group | Presets |
    |---|---|
-   | Tasten & Saiten | Klavier, Gitarre, Bass, Geige, Bratsche, Cello |
-   | Bläser, Balg & Stimme | Flöte, Oboe, Trompete, Horn, Akkordeon, Stimme/Vocal |
-   | Mallets | Kalimba, Xylophon |
-   | Ungestimmt | Drums, Percussion, RND FX Perc |
-   | Sonstiges | Eigenes |
+   | Keys & strings | Piano, guitar, bass, violin, viola, cello |
+   | Winds, bellows & voice | Flute, oboe, trumpet, horn, accordion, voice/vocal |
+   | Mallets | Kalimba, xylophone |
+   | Untuned | Drums, percussion, RND FX Perc |
+   | Other | Custom |
 
-   Dann den **Modus** wählen: gestimmt oder ungestimmt (Varispeed auf den nächsten Halbton).
-4. **AUFNAHME** drücken und spielen.
-5. Ergebnis prüfen: Sample-Map, Liste, Vorschau über die Tastatur (`A S D F …`) oder MIDI.
-6. Optional **fehlende Töne auffüllen**, wahlweise mit Tape-LFO (Standard 0 %).
-7. **Export** wählen und **speichern** (`.smp01`, optional verschlüsselt `.smp01.enc`; alte
-   `.sfproj` werden gelesen).
+   Then select the **mode**: tuned or untuned (varispeed to the nearest semitone).
+4. Press **RECORD** and play.
+5. Review the results: sample map, sample list and preview using the keyboard (`A S D F …`) or MIDI.
+6. Optionally **fill missing notes**, with optional tape LFO (default 0%).
+7. Select **Export** and **save** (`.smp01`, optionally encrypted `.smp01.enc`; legacy `.sfproj` files can be opened).
 
-## Exportziele
+## Export Targets
 
-| Ziel | Dateien |
+| Target | Files |
 |---|---|
 | SFZ | `.sfz` + WAV |
 | SoundFont 2 | `.sf2` |
@@ -141,41 +130,40 @@ Prüfsummen und dem Link zur Web-Version.
 | FL Studio | `.sf2` + `.sfz` |
 | Reason 5 – 14 | NN-XT `.sxt` |
 | Ardour | `.sf2` (ACE Fluid Synth) + `.sfz` |
-| Ableton Live | Sampler `.adv`, Drum Rack `.adg` (experimentell) |
-| WAV | nur WAV-Ordner |
+| Ableton Live | Sampler `.adv`, Drum Rack `.adg` (experimental) |
+| WAV | WAV directory only |
 
-Jedes ZIP enthält eine Installationsanleitung in der Sprache der Oberfläche.
+Each ZIP includes installation instructions in the selected interface language.
 
-## Sicherheit & Datenschutz
+## Security & Privacy
 
-Siehe `SECURITY.md` (OWASP Top 10:2025, ASVS 5.0, NIST SSDF, Electron Security Checklist) und
-`DATENSCHUTZ.md` (DSGVO Art. 25/32). Die SBOM liegt in `sbom.cdx.json`. Prüfen mit:
+See `SECURITY.md` (OWASP Top 10:2025, ASVS 5.0, NIST SSDF, Electron Security Checklist) and `DATENSCHUTZ.md` (GDPR Articles 25/32). The SBOM is available in `sbom.cdx.json`. Verify it with:
 
 ```
 node tools/generate-sbom.mjs --verify
 ```
 
-## Tests & Werkzeuge
+## Tests & Tools
 
 ```
-npm test            # DSP, alle Exportformate, Sicherheit (inkl. Electron-Konfiguration), Übersetzungen
-npm run i18n        # fehlende englische Übersetzungen auflisten
-npm run sbom        # SBOM neu erzeugen
+npm test            # DSP, all export formats, security (including Electron configuration), translations
+npm run i18n        # List missing English translations
+npm run sbom        # Regenerate the SBOM
 ```
 
-## Architektur (Kurzfassung)
+## Architecture Overview
 
 ```
-index.html, css/, js/, assets/   App (Web + Desktop identisch)
-  js/i18n/                       i18n.js (Sprachwahl, t()), en.js (Übersetzungen; Schlüssel = deutscher Text)
-  js/config.js                   APP-Daten, Instrument-Presets & Gruppen, Standardwerte
+index.html, css/, js/, assets/   App (identical for web and desktop)
+  js/i18n/                       i18n.js (language selection, t()), en.js (translations; keys = German text)
+  js/config.js                   App data, instrument presets & groups, defaults
   js/export/formats/             sfz · sf2 · exs · sxt · ableton · wav-only
-electron/main.cjs                Desktop-Hauptprozess (gehärtet)
-build/                           Icons (icns/ico/png), macOS-Entitlements
-download/                        Landingpage (index.html, download.css, download.js, config.js)
-.github/workflows/release.yml    Build & Release für alle Systeme
-serve.py, start-*                sicherer lokaler Server für die Web-Version
-tests/, tools/                   Tests, SBOM, i18n-Prüfung, Release-Prüfsummen
+electron/main.cjs                Desktop main process (hardened)
+build/                           Icons (icns/ico/png), macOS entitlements
+download/                        Landing page (index.html, download.css, download.js, config.js)
+.github/workflows/release.yml    Build & release for all operating systems
+serve.py, start-*                Secure local server for the web version
+tests/, tools/                   Tests, SBOM, i18n checks, release checksums
 ```
 
-**Neue Sprache:** `js/i18n/fr.js` nach dem Muster von `en.js` anlegen und in `i18n.js` eintragen.
+**Adding a language:** Create `js/i18n/fr.js` following the example of `en.js` and register it in `i18n.js`.
