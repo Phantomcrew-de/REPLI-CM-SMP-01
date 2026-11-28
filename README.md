@@ -167,3 +167,14 @@ tests/, tools/                   Tests, SBOM, i18n checks, release checksums
 ```
 
 **Adding a language:** Create `js/i18n/fr.js` following the example of `en.js` and register it in `i18n.js`.
+
+---
+
+### 🤝 Author
+
+Made by Julius – [phantomcrew.eu](https://phantomcrew.eu/)
+
+<a href="https://www.buymeacoffee.com/phantomcrew" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
+
+
