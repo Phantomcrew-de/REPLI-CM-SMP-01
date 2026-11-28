@@ -1,5 +1,22 @@
 # REPLI CM SMP-01
 
+<p align="center">
+  <a href="https://github.com/Phantomcrew-de/REPLI-CM-SMP-01"><img src="docs/images/logo.png" alt="Phantomcrew REPLI CM SMP-01" width="850"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases"><img src="https://img.shields.io/badge/Download-GitHub%20Releases-ff8800?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"></a>
+  <a href="https://github.com/Phantomcrew-de"><img src="https://img.shields.io/badge/Developer-Phantomcrew-91c957?style=for-the-badge&logo=github&logoColor=white" alt="Developer: Phantomcrew"></a>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Electron-191970?logo=electron&logoColor=white" alt="Electron">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white" alt="Node.js 20+">
+  <img src="https://img.shields.io/badge/Web%20Audio-API-555555" alt="Web Audio API">
+</p>
+
 REPLI CM SMP-01 ist ein automatischer Multisampler für akustische Instrumente.
 
 * **Automatik**: Spiel einfach. Jeder Ton wird erkannt, mit Tonhöhe und Anschlagsdynamik. Er wird
@@ -7,6 +24,30 @@ REPLI CM SMP-01 ist ein automatischer Multisampler für akustische Instrumente.
 * **Varianten**: Web-Version im Browser und Desktop-App für macOS, Windows und Linux (Electron).
 * **Sprache**: Deutsch und Englisch, je nach Sprache des Browsers bzw. Systems. Erzwingen lässt sie
   sich mit `?lang=de` bzw. `?lang=en`.
+
+## Desktop-App herunterladen
+
+<img src="docs/images/app-icon.png" alt="REPLI CM App-Icon" width="96" align="right">
+
+Die Desktop-App ist für macOS, Windows und Linux vorgesehen. Alle veröffentlichten Versionen findest du auf der [GitHub Release-Seite](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases). Die folgenden Direktlinks verweisen auf die jeweiligen Dateien des neuesten Releases, sofern diese veröffentlicht wurden.
+
+| Plattform | Downloads |
+|---|---|
+| ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white) | [Apple Silicon (ARM64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-mac-arm64.dmg) · [Intel (x64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-mac-x64.dmg) |
+| ![Windows](https://img.shields.io/badge/Windows-0078D4?logo=windows&logoColor=white) | [Installer (x64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-win-x64-setup.exe) · [Portable (x64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-win-x64-portable.exe) |
+| ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) | [AppImage (x86_64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-linux-x86_64.AppImage) · [AppImage (ARM64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-linux-arm64.AppImage) |
+
+[Alle Releases und Versionshinweise](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases) · [SHA256-Prüfsummen](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/SHA256SUMS.txt)
+
+## Screenshot
+
+![REPLI CM SMP-01 – englische Benutzeroberfläche mit Recorder, Sample-Map, Sample-Liste und Keyboard](docs/images/screenshot.png)
+
+## Entwickler
+
+Entwickelt von **[Phantomcrew](https://github.com/Phantomcrew-de)**.
+
+**Tags:** `audio` · `multisampler` · `sampling` · `music-production` · `electron` · `javascript` · `web-audio-api` · `midi` · `sfz` · `soundfont` · `cross-platform`
 
 ---
 
