@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases"><img src="https://img.shields.io/badge/Download-GitHub%20Releases-ff8800?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"></a>
+  <a href="https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/tag/v0.1"><img src="https://img.shields.io/badge/Download-GitHub%20Releases-ff8800?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"></a>
   <a href="https://github.com/Phantomcrew-de"><img src="https://img.shields.io/badge/Developer-Phantomcrew-91c957?style=for-the-badge&logo=github&logoColor=white" alt="Developer: Phantomcrew"></a>
 </p>
 <p align="center">
@@ -29,15 +29,17 @@ REPLI CM SMP-01 ist ein automatischer Multisampler für akustische Instrumente.
 
 <img src="docs/images/app-icon.png" alt="REPLI CM App-Icon" width="96" align="right">
 
-Die Desktop-App ist für macOS, Windows und Linux vorgesehen. Alle veröffentlichten Versionen findest du auf der [GitHub Release-Seite](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases). Die folgenden Direktlinks verweisen auf die jeweiligen Dateien des neuesten Releases, sofern diese veröffentlicht wurden.
+Die Desktop-App ist für macOS, Windows und Linux vorgesehen. Alle veröffentlichten Versionen findest du auf der [GitHub Release-Seite](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases). Die folgenden Direktlinks verweisen auf die veröffentlichten Dateien von [Version v0.1](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/tag/v0.1).
 
 | Plattform | Downloads |
 |---|---|
-| ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white) | [Apple Silicon (ARM64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-mac-arm64.dmg) · [Intel (x64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-mac-x64.dmg) |
-| ![Windows](https://img.shields.io/badge/Windows-0078D4?logo=windows&logoColor=white) | [Installer (x64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-win-x64-setup.exe) · [Portable (x64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-win-x64-portable.exe) |
-| ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) | [AppImage (x86_64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-linux-x86_64.AppImage) · [AppImage (ARM64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/REPLI-CM-SMP-01-linux-arm64.AppImage) |
+| ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white) | [Apple Silicon (ARM64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/download/v0.1/REPLI-CM-SMP-01-mac-x64.AppleSillicon.dmg) · [Intel (x64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/download/v0.1/REPLI-CM-SMP-01-mac-arm64.dmg) |
+| ![Windows](https://img.shields.io/badge/Windows-0078D4?logo=windows&logoColor=white) | [Installer (x64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/download/v0.1/REPLI-CM-SMP-01-win-x64-setup.exe) · [Portable (x64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/download/v0.1/REPLI-CM-SMP-01-win-x64-portable.exe) |
+| ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) | [AppImage (x86_64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/download/v0.1/REPLI-CM-SMP-01-linux-x86_64.AppImage) · [AppImage (ARM64)](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/download/v0.1/REPLI-CM-SMP-01-linux-arm64.AppImage) |
 
-[Alle Releases und Versionshinweise](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases) · [SHA256-Prüfsummen](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/latest/download/SHA256SUMS.txt)
+[Alle Releases und Versionshinweise](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases) · [SHA256-Prüfsummen](https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/tag/v0.1#verfügbare-plattformen)
+
+**Hinweis zu macOS:** Die Dateinamen im Release sind widersprüchlich. Die Zuordnung folgt den veröffentlichten SHA-256-Prüfsummen; die Binärarchitektur wurde nicht separat geprüft.
 
 ## Screenshot
 
@@ -100,9 +102,7 @@ Web-Version führt ein Hinweis zur Download-Seite.
 `download/index.html` gibt es auf Deutsch und Englisch, mit OS-Erkennung, allen Downloads,
 Prüfsummen und dem Link zur Web-Version.
 
-* **Download-Links**: In `download/config.js` die Variable `RELEASE_BASE` auf eure Release-URL
-  setzen, z. B. `https://github.com/<owner>/<repo>/releases/latest/download/`. Die Dateinamen sind
-  versionsunabhängig, `latest` zeigt also immer auf die neueste Version.
+* **Download-Links**: In `download/config.js` verweist `RELEASE_BASE` auf `https://github.com/Phantomcrew-de/REPLI-CM-SMP-01/releases/download/v0.1/`. Bei neuen Releases die URL und die tatsächlichen Asset-Dateinamen in `FILES` aktualisieren.
 * **Hosting**: Für eine öffentliche Seite die Ordner `download/` und `assets/` gemeinsam hochladen,
   dazu bei Bedarf die Web-Version (`index.html`, `css/`, `js/`), z. B. auf GitHub Pages.
 
