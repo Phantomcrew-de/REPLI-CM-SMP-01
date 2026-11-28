@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self' blob:; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<title>REPLI CM SMP-01 – by Phantomcrew</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/rack.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<div id="app">
+  <div class="dl-banner" id="dlBanner">
+    <span class="dl-banner-icon"></span>
+    <span data-i18n="REPLI CM gibt es auch als Desktop-App für macOS, Windows und Linux.">REPLI CM gibt es auch als Desktop-App für macOS, Windows und Linux.</span>
+    <a class="dl-banner-link" href="download/index.html" data-i18n="Herunterladen →">Herunterladen →</a>
+    <button class="dl-banner-close" id="dlClose" type="button" aria-label="×" data-i18n-title="Hinweis ausblenden">×</button>
+  </div>
+
+  <header class="topbar">
+    <button class="brand" id="btnAbout" type="button" data-i18n-title="Über REPLI CM SMP-01">
+      <img src="assets/logo-sm.png" alt="REPLI CM SMP-01 – Phantomcrew" class="brand-logo">
+    </button>
+    <div class="lcd lcd-name">
+      <label for="projectName" data-i18n="PROJEKT">PROJEKT</label>
+      <input id="projectName" spellcheck="false" autocomplete="off" maxlength="64">
+    </div>
+    <div class="tb-group">
+      <button class="btn" id="btnNew" data-i18n="Neu" data-i18n-title="Neues Projekt">Neu</button>
+      <button class="btn" id="btnOpen" data-i18n="Öffnen…" data-i18n-title="Projektdatei öffnen">Öffnen…</button>
+      <button class="btn" id="btnSave" data-i18n="Speichern" data-i18n-title="Projekt speichern">Speichern</button>
+      <input type="file" id="fileOpen" accept=".smp01,.sfproj,.enc" hidden>
+    </div>
+    <div class="lcd lcd-status" id="statusLcd"><span class="status-led"></span><span id="statusText">…</span></div>
+    <div class="tb-group">
+      <button class="btn" id="btnPrivacy" data-i18n="ⓘ Datenschutz" data-i18n-title="Datenschutz & Sicherheit">ⓘ Datenschutz</button>
+      <button class="btn btn-accent" id="btnExportTop" data-i18n="Export ▸" data-i18n-title="Instrument exportieren">Export ▸</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="col col-left" id="colLeft"></aside>
+    <section class="col col-center">
+      <div id="displaySlot"></div>
+      <div id="mapSlot"></div>
+      <div id="listSlot" class="grow"></div>
+    </section>
+    <aside class="col col-right" id="colRight"></aside>
+  </main>
+
+  <footer class="keys" id="keysSlot"></footer>
+</div>
+
+<div id="bootMsg" class="boot-msg">REPLI CM SMP-01 …<br><br>
+Bitte über <b>start-windows.bat</b> / <b>start-mac.command</b> / <b>start-linux.sh</b> starten – oder die Desktop-App verwenden.<br>
+Please start via <b>start-windows.bat</b> / <b>start-mac.command</b> / <b>start-linux.sh</b> – or use the desktop app.</div>
+
+<div id="overlay" class="overlay hidden">
+  <div class="overlay-box panel">
+    <div class="panel-head"><span class="screw"></span><span class="panel-title" id="overlayTitle">…</span><span class="screw"></span></div>
+    <div class="panel-body">
+      <div class="progress"><i id="overlayBar"></i></div>
+      <div class="overlay-text" id="overlayText"></div>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

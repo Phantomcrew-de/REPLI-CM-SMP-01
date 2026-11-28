@@ -1,0 +1,126 @@
+{
+  "name": "repli-cm-smp-01",
+  "productName": "REPLI CM SMP-01",
+  "version": "2.0.0",
+  "description": "REPLI CM SMP-01 by Phantomcrew – automatischer Multisampler für akustische Instrumente",
+  "author": {
+    "name": "Phantomcrew"
+  },
+  "homepage": "https://example.com/replicm",
+  "license": "SEE LICENSE IN LICENSES/README.md",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "start": "python3 serve.py",
+    "app": "electron .",
+    "test": "node tests/run-all.mjs",
+    "sbom": "node tools/generate-sbom.mjs",
+    "i18n": "node tools/i18n-keys.mjs",
+    "dist": "electron-builder --publish never && node tools/release-artifacts.mjs",
+    "dist:mac": "electron-builder --mac --publish never && node tools/release-artifacts.mjs",
+    "dist:win": "electron-builder --win --publish never && node tools/release-artifacts.mjs",
+    "dist:linux": "electron-builder --linux --publish never && node tools/release-artifacts.mjs"
+  },
+  "devDependencies": {
+    "electron": "45.4.1",
+    "electron-builder": "26.15.3"
+  },
+  "build": {
+    "appId": "com.phantomcrew.replicm.smp01",
+    "productName": "REPLI CM SMP-01",
+    "copyright": "© 2026 Phantomcrew",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "index.html",
+      "css/**",
+      "js/**",
+      "assets/**",
+      "electron/**",
+      "package.json",
+      "!**/*.map"
+    ],
+    "asar": true,
+    "electronFuses": {
+      "runAsNode": false,
+      "enableCookieEncryption": false,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "enableEmbeddedAsarIntegrityValidation": true,
+      "onlyLoadAppFromAsar": true,
+      "loadBrowserProcessSpecificV8Snapshot": false,
+      "grantFileProtocolExtraPrivileges": false
+    },
+    "mac": {
+      "category": "public.app-category.music",
+      "icon": "build/icon.icns",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "hardenedRuntime": true,
+      "gatekeeperAssess": false,
+      "entitlements": "build/entitlements.mac.plist",
+      "entitlementsInherit": "build/entitlements.mac.plist",
+      "extendInfo": {
+        "NSMicrophoneUsageDescription": "REPLI CM nimmt dein Instrument über das Mikrofon bzw. Audio-Interface auf. / REPLI CM records your instrument via microphone or audio interface.",
+        "LSApplicationCategoryType": "public.app-category.music"
+      },
+      "artifactName": "REPLI-CM-SMP-01-mac-${arch}.${ext}"
+    },
+    "dmg": {
+      "artifactName": "REPLI-CM-SMP-01-mac-${arch}.${ext}",
+      "title": "REPLI CM SMP-01"
+    },
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "REPLI CM SMP-01",
+      "artifactName": "REPLI-CM-SMP-01-win-${arch}-setup.${ext}"
+    },
+    "portable": {
+      "artifactName": "REPLI-CM-SMP-01-win-${arch}-portable.${ext}"
+    },
+    "linux": {
+      "icon": "build/icons",
+      "category": "Audio",
+      "synopsis": "Automatischer Multisampler / automatic multisampler",
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ],
+      "artifactName": "REPLI-CM-SMP-01-linux-${arch}.${ext}"
+    }
+  }
+}

@@ -1,0 +1,1336 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:c85effb5-299e-4bc1-8389-c1a3c60c40ec",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-28T16:21:29.525Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "tools/generate-sbom.mjs",
+          "version": "2.0.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "replicm",
+      "name": "REPLI CM SMP-01",
+      "version": "2.0.0",
+      "supplier": {
+        "name": "Phantomcrew"
+      },
+      "description": "Automatischer Multisampler im Browser (HTML/JS, ohne externe Laufzeitabhängigkeiten)",
+      "licenses": [
+        {
+          "license": {
+            "name": "Lizenz vom Rechteinhaber festzulegen (eigener Code)"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "replicm:runtime-dependencies",
+          "value": "0 (keine npm-/CDN-Pakete)"
+        },
+        {
+          "name": "replicm:network",
+          "value": "keine ausgehenden Verbindungen; Server nur 127.0.0.1"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "application",
+      "bom-ref": "replicm-source",
+      "name": "REPLI CM SMP-01 Quellcode",
+      "version": "2.0.0",
+      "description": "Eigener Code (JavaScript-Module, CSS, HTML, Python-Startserver, Tests, Dokumentation)",
+      "components": [
+        {
+          "type": "file",
+          "bom-ref": "file:DATENSCHUTZ.md",
+          "name": "DATENSCHUTZ.md",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "414cf47deb69b5a89a04f44de6f926523901b4a3b655bbe6e3af638dee6696a9"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:LICENSES/README.md",
+          "name": "LICENSES/README.md",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "297b171ff47d4ec5d0ccdf4f64c415387a605808bf0fd8eb54cf30361e159928"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:README.md",
+          "name": "README.md",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "3140aabb5f26d1b16521fd1f2b6b53da994a22b0f1d7586339c8d094954d9f8f"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:SECURITY.md",
+          "name": "SECURITY.md",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "456796772bb01eec85a9930eee72be0d1be217c19fee0efd175e0ca088013a4e"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:THIRD_PARTY_NOTICES.md",
+          "name": "THIRD_PARTY_NOTICES.md",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "fe2f2fe61af45ff3589f592adec913caa7331f2ee0b4f1ec04b8db06ad95f778"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:assets/favicon.png",
+          "name": "assets/favicon.png",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "856471674cb5c46287d609378e772cbe3d0a08c269f21c8fef90452be330ff21"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:assets/icon-192.png",
+          "name": "assets/icon-192.png",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "cfc056ba6ea5baca86534379236e8b9fc7eae0582352df3a11731e98a54b6967"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:assets/icon-512.png",
+          "name": "assets/icon-512.png",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "cd0b5a1c1688955f5152d6e8347894a91b72d45dd2df48493e1e5a2ef7cb4f24"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:assets/logo-sm.png",
+          "name": "assets/logo-sm.png",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "be751d012ca0b900a41194505264b35931c92221d1b046fd27fc640d342a23e6"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:assets/logo.png",
+          "name": "assets/logo.png",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "dfec88f52e814c903ecaaa598bdd1923fe595c9a8b946d4cfbe7d709d4f59b13"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:assets/tex-brushed.jpg",
+          "name": "assets/tex-brushed.jpg",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "d8e11279078c5de8001435fbc55eb0fcccc4687d3889befc5bdbcd77c48afa22"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:assets/tex-dark.jpg",
+          "name": "assets/tex-dark.jpg",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "b572ea271cb71b1eff77cd7e3c53983af389e3dcb52c721cd8f8f5debc0211cb"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:build/entitlements.mac.plist",
+          "name": "build/entitlements.mac.plist",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "36beb26a00883025eac477068bf3efafb792f0d097c3bba1b9740293d771ec4b"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:build/icon.icns",
+          "name": "build/icon.icns",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "0ee781073c897866de18498f60545663302284645a6ee7a07a83918465b9c869"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:build/icon.ico",
+          "name": "build/icon.ico",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "2fd4425b571ce0c34876430db235f701a0cddf9b8f2dff9aa501d2d38fab59ad"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:build/icon.png",
+          "name": "build/icon.png",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "d4cd65b19a840403023b66f3216e345bc93a661f4ebf5b3452c9f5203b7ee783"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:build/icons/1024x1024.png",
+          "name": "build/icons/1024x1024.png",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "d4cd65b19a840403023b66f3216e345bc93a661f4ebf5b3452c9f5203b7ee783"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:build/icons/128x128.png",
+          "name": "build/icons/128x128.png",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "725dc1449ef17db3033e666b8a51d5fa0948f4540f9278f98f1b35b7d83d9dc0"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:build/icons/16x16.png",
+          "name": "build/icons/16x16.png",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "4daf9358eb4d262a56a5f14b679773c23ac7c27c483e61de840e63b5516f5118"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:build/icons/256x256.png",
+          "name": "build/icons/256x256.png",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "b6f2ac994847036da4e3bd5074787b33a3d80823f000d3f89313ff2d3f6d42b4"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:build/icons/32x32.png",
+          "name": "build/icons/32x32.png",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "e083e363ea02179614baafd5409c49c20ad4d69b0882d3f5d7799b626dec7231"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:build/icons/48x48.png",
+          "name": "build/icons/48x48.png",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "d0f34ffacf7174f1f7059890d39f7b458d56c663e842bfcf1652c7d6659a16fd"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:build/icons/512x512.png",
+          "name": "build/icons/512x512.png",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "2bcc4c92451e56d102a4f02ed92ae117e881404e9b8b76a0c0d7f98e188b206a"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:build/icons/64x64.png",
+          "name": "build/icons/64x64.png",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "502373fbd77648d9038fc12d28b080037981e98e1c16fadd6ae1d637158039c2"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:css/base.css",
+          "name": "css/base.css",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "452a14c4abcb888196f760924c6b4dc9fb9ede3bfd8c0b588b4d7a03dd9c4789"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:css/components.css",
+          "name": "css/components.css",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "7c4a7b999a611c0921b42efc2f90808cdf800688b2c648216fa1daa2a579c753"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:css/rack.css",
+          "name": "css/rack.css",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "9763c18ea6077cc57be24cc8a6eec0058299f7cee0b71546a81b5ea5aca4ee1f"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:download/config.js",
+          "name": "download/config.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "17a383977ddaa166700180fea6a14b2ae03d4257cc5bb184a108b6f31a0fcc51"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:download/download.css",
+          "name": "download/download.css",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "7cec83d502b42531c28c0e6ed7ffe5a23b64de7959920724efa1f3a40857301e"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:download/download.js",
+          "name": "download/download.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "47a148f3ff0143e726532392c39ac2c9226c76ab919091f59df2762ac67320e6"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:download/index.html",
+          "name": "download/index.html",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "5de2dd1534335d9c931b57906e5629cc688c81cf9d04b8214bb19a0f50ad7ba9"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:electron/main.cjs",
+          "name": "electron/main.cjs",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "bdd0ccb84f7758ff421ac2da9fd04be57430e8a5d2005074694f7ede696373a2"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:index.html",
+          "name": "index.html",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "d435dc18bb777d55c17cf7bacf51bf5085090069b60c419c69c683d2161e5516"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/app/session.js",
+          "name": "js/app/session.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "e7d7bc0e865ee274454d9c140888c1a5ce9ba9689fe857fec62a2eecaa195544"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/audio/devices.js",
+          "name": "js/audio/devices.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "49477cd27079c2602c880cbd81e3bfeeca714dc18ca83d2c1b3eff689b8d0d01"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/audio/engine.js",
+          "name": "js/audio/engine.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "39ed0a53a791125e27002f4a64a5ad78741917e927a71dc94d2ce5c2719c466f"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/audio/recorder-worklet.js",
+          "name": "js/audio/recorder-worklet.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "7966469ff1f32e576dbf14e19346f899fc3cc132a8a8246619d3d50e86f8442c"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/audio/segmenter.js",
+          "name": "js/audio/segmenter.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "4103f01e41e6c347d07af5f6298a8f469bdad09d7f72d6d4166eab9af30215b3"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/config.js",
+          "name": "js/config.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "90a79a9e67c605d70eb81490f665d56dd1363251e9c6f4f7493c5a607d6a4c4e"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/core/eventbus.js",
+          "name": "js/core/eventbus.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "f305c17ed4f580773a85843f4387342de5be23eca9d7e3270132dacd8b4c5c37"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/core/notes.js",
+          "name": "js/core/notes.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "ecaefffafdcefb26a464a066c8af6a33038308994402589f6ec5a2ccd8c2181f"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/core/store.js",
+          "name": "js/core/store.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "9a2c1b27b5ba530e1a4c2241d843c1f1588068ad5423b8151731edfc51c5f132"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/core/validate.js",
+          "name": "js/core/validate.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "800e40970dbffb9f0a54f37ca3097cfd33adf8e22a935152ddf60dbbed9acb1a"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/dsp/analysis.js",
+          "name": "js/dsp/analysis.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "92202295c0618e2d11d3b97971c801235ab303d9fce4bd10d478d8e75de3832a"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/dsp/fades.js",
+          "name": "js/dsp/fades.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "23b877bea24bd5bf963cd2199fd26be8661ea6ff470bb67a653d2aa51de2d81c"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/dsp/pitch.js",
+          "name": "js/dsp/pitch.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "6b0212bfe5dcb0fb17fa86ab4638686e8e56989aae3d7e88e1f18aa71b583e84"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/dsp/process.js",
+          "name": "js/dsp/process.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "6566bd3b301cfd43e991375e6759fa37f340d17e752c58229379a4ce15741829"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/dsp/quality.js",
+          "name": "js/dsp/quality.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "951a7abe959443fdd6b17989e3cdf9ae1ccfec7ebb2d82d475c6896afcb3045a"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/dsp/resample.js",
+          "name": "js/dsp/resample.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "f326e4a28d2bcbfa4b86741aed49c85674fa4a03bd16b328e0c2059a1cf6a729"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/dsp/tape.js",
+          "name": "js/dsp/tape.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "63bd9e0bd034540e38e4feca83e19a2e3f7c1230200ba9443cc14c52bc0bf264"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/export/binary.js",
+          "name": "js/export/binary.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "fd30d79e8ba6b23e0f04042a1f900f4312adcb476e0524ad7909eb2acf3643b4"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/export/exporter.js",
+          "name": "js/export/exporter.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "940cf38b42a85772a4fc4ced9c1808d1c232976a716b1ada137af148129dc92c"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/export/formats/ableton.js",
+          "name": "js/export/formats/ableton.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "6dcb0cfa056e67b1f6b499f64e731aec5210b9ff1a0f823e40434bfa8d75d3ae"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/export/formats/exs.js",
+          "name": "js/export/formats/exs.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "33d81adcfbf50a5553e93076c7c6e3780f1f052aa5e8d5461d6c8875af35a477"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/export/formats/sf2.js",
+          "name": "js/export/formats/sf2.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "b880228a3804626d96c2ea6ce894d406934d69737d475016ba08c18f9d70b3de"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/export/formats/sfz.js",
+          "name": "js/export/formats/sfz.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "81b13dd67e77908122a256f943ab1d7067e43f2529183dd6067cf7cd1087b7fd"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/export/formats/sxt.js",
+          "name": "js/export/formats/sxt.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "7363ecb2986e2bf531f0e4e2dac088f571484cb076f81a038271a9e6b564dc48"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/export/formats/wav-only.js",
+          "name": "js/export/formats/wav-only.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "a30937f693ae6c79cf35607e1ea5a08edb0a2c7d8635dd0821b73f808a199fdb"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/export/mapping.js",
+          "name": "js/export/mapping.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "209d69cd5928b7ff06f7916adde50bee78b324a55ab5f16335f1ac7b1d5c2443"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/export/targets.js",
+          "name": "js/export/targets.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "c5b58f7cab8e3ec606ebb549f099d829a01e95d011992ad5b249ee769ef32892"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/export/wav.js",
+          "name": "js/export/wav.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "5095c14a5a9e727b5fefcbb12c44dbe12f82038c5f43cf4dce0629dd8cc5db66"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/export/zip.js",
+          "name": "js/export/zip.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "8a9f0a820b69063c152212c2ff11829d800161d869e2121f3861fe365f5e41f8"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/i18n/en.js",
+          "name": "js/i18n/en.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "d86befa6c2e44aef6c6598e5afd2e7df97afb32c45f681dc50268a19afa304f9"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/i18n/i18n.js",
+          "name": "js/i18n/i18n.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "3cec21e36c8cada9d67b892831d985678cfb29385071d0daddd112ac76b497d1"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/input/midi.js",
+          "name": "js/input/midi.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "dc853ee2ff0964632fc9d366b1b8b1cebaaa0dd4298d8aa3221a6a85e2f94353"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/input/qwerty.js",
+          "name": "js/input/qwerty.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "3d1c3a5c77be0a982c15e74bb8b00e28639c2c895728605b3a7f0cbd8f40365c"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/main.js",
+          "name": "js/main.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "c1b38be9b4d3ac1a0a97ca977f8e28640fa03214b2e974c56daaf96813da1182"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/project/crypto.js",
+          "name": "js/project/crypto.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "7953f7cc69a1222e8207d7f20a236381dc3ab876c41cca2d9d2661466b62dfb6"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/project/project-io.js",
+          "name": "js/project/project-io.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "90dd28e9b6abd9f3dbd17e2e585fd0719799fb067ef503e3a2b4399875036051"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/sampler/calibration.js",
+          "name": "js/sampler/calibration.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "97d03c1a02e80397e2167c7798285cde6eb812a0a6e3f0ce76e02abd6beb4780"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/sampler/interpolate.js",
+          "name": "js/sampler/interpolate.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "64e3c9591f90f5e3ded75b2d1b409080563d55119da450ad360498a244565ae0"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/sampler/library.js",
+          "name": "js/sampler/library.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "4b645f6134b0bb4c7ed8f9c34b344b6013954afd1a6dcd91b5b0e86ed7843438"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/sampler/voice-player.js",
+          "name": "js/sampler/voice-player.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "99ea369b333133f020c381739ca328fd0bad44e05393883dbdf03d52c6778ba5"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/controls.js",
+          "name": "js/ui/controls.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "1d7e65714c6207b69201686eb95cff54174ba6a05016715a2583cb2095cf930b"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/dialogs.js",
+          "name": "js/ui/dialogs.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "3ef1140f9df7ea5e912bdb9d61dbd49a86638318a21b67d3e544951d8dfd2b3d"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/dom.js",
+          "name": "js/ui/dom.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "1f73f969eb81154abe2d40369c74f1fa92fae902f06eeb96aed803a79a4659bf"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/keyboard-view.js",
+          "name": "js/ui/keyboard-view.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "77ac743ecf2538cbb5b50d77bbbaba5bee90db1c57a05c26384bf8a799493770"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/meter.js",
+          "name": "js/ui/meter.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "a82ef5659bba674ffaa1b3ee4961d64ba1aae3fef7b3915df0f310a79b81623a"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/panels/calibration-panel.js",
+          "name": "js/ui/panels/calibration-panel.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "d20688f0940ef08868380ff165501b9083d0e3170f1551c6fe94bd4e5a6149b6"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/panels/capture-panel.js",
+          "name": "js/ui/panels/capture-panel.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "211dc290cf6ca8a98743ec5bfed060dca04849a88364b4066952d1542c620b2a"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/panels/display-panel.js",
+          "name": "js/ui/panels/display-panel.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "95b3d99d79d9b53b907129927b1a63aab828ee4f086d366d8d7ab62dce35f8fb"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/panels/export-panel.js",
+          "name": "js/ui/panels/export-panel.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "d198fe7025e16d74f362fe0c7f874b61881dc80497a65d14ef8cd2e0df71a6ad"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/panels/input-panel.js",
+          "name": "js/ui/panels/input-panel.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "3d989490cb912cef79cbe7de794026bfbeb968b0786f572e5d615ee1732bc636"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/panels/instrument-panel.js",
+          "name": "js/ui/panels/instrument-panel.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "8d6eecefb22ae142b5a469b3e1e98c987781edff66399f5c328202e4e6da855b"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/panels/interp-panel.js",
+          "name": "js/ui/panels/interp-panel.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "610a55e48f7ddc40ba1e7901fb9a32818ad120a90ca5fbbd431b6792770118f4"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/panels/keys-panel.js",
+          "name": "js/ui/panels/keys-panel.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "ecc1aab6731cb8cef0962dfdbde63c8f5ae9a32145fac5729bd99203165458ee"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/panels/list-panel.js",
+          "name": "js/ui/panels/list-panel.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "125cb67f73190cbe4f17cc6b86ca768f81972b89fc9c15ef9768af0b37cf39d4"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/panels/map-panel.js",
+          "name": "js/ui/panels/map-panel.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "e6890dfbc821d5137d33dc2c0dacc80c0aff54574b9528437cdb60f4762e6e77"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/sample-map.js",
+          "name": "js/ui/sample-map.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "4a15f5d3aaa30a376a760b4cbb855dd46eb106a72d766e4106b686b6d27358ba"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/status.js",
+          "name": "js/ui/status.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "e88b2c1daf99cb3234187cf6e095b483e4b994c708d60029c405b26303f15cab"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/ui/waveform.js",
+          "name": "js/ui/waveform.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "bc642513877486a05bce207ead2720d02a9488a288fc66518f48801d96a91229"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:package.json",
+          "name": "package.json",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "cbe92fa29bb9369015c07591c064ce726e8007a9eadf4ce9609b157c900857b8"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:serve.py",
+          "name": "serve.py",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "7cebcc0250d43bb1e1fbc1d4777564bc63b3a8b4938f641ed470c24ec62b7090"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:start-linux.sh",
+          "name": "start-linux.sh",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "c1c438515e91b6a5da4fb93d628cf37698b9855ca3eaa84960b78c1cf3d15818"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:start-mac.command",
+          "name": "start-mac.command",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "c1c438515e91b6a5da4fb93d628cf37698b9855ca3eaa84960b78c1cf3d15818"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:start-windows.bat",
+          "name": "start-windows.bat",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "b6f56affbe95be3c72c8440f4b889b379b94f9d2841a922d2ea073f864914f6d"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:tests/dsp.test.mjs",
+          "name": "tests/dsp.test.mjs",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "87ee2472c57056610388b20d3db049ecbac939e72d645e143c490c3a73ab17c3"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:tests/formats.test.mjs",
+          "name": "tests/formats.test.mjs",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "44a0b8fc47c32df5290ddab17d24144f4bb27cc0b033fe3cbd914e0dc5be655e"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:tests/helpers.mjs",
+          "name": "tests/helpers.mjs",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "f55ca928755eebd6100322175523642d432b9f338aaccfd8a0046b265980b565"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:tests/i18n.test.mjs",
+          "name": "tests/i18n.test.mjs",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "adb6ca6cac50ed3e0cbf80aed7c3b106e94a69fe96b999c53bc6c1d85cba9b9f"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:tests/run-all.mjs",
+          "name": "tests/run-all.mjs",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "ea7510d378018e8672da0d574edf90c160e5a73435f36edd783b73245c1131c7"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:tests/security.test.mjs",
+          "name": "tests/security.test.mjs",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "669fc6e882466b1d1bcceb30f38bd497dc9d6cd3a72dc74b76122d881ef32d7f"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:tools/generate-sbom.mjs",
+          "name": "tools/generate-sbom.mjs",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "a2b3499824599901e16ec861f18a71ad20aca8d9b5f094b6b6d73c6f0af48a91"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:tools/i18n-keys.mjs",
+          "name": "tools/i18n-keys.mjs",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "1852fe1754be54999de4c421d9f1aa849193d6015d321abdc60a43653b5677e4"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:tools/release-artifacts.mjs",
+          "name": "tools/release-artifacts.mjs",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "f77546174e968cc9cbfcc3dfe914457a03b235921d819f2dc7dbc2edbb8c2f1b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "convertwithmoss-ableton-templates",
+      "name": "ConvertWithMoss – Ableton-Sampler-Vorlagen",
+      "version": "21.0.0 (Commit 1a269ea19e0eff5261cc8819c4d664b4d5bc52c5)",
+      "supplier": {
+        "name": "Jürgen Moßgraber",
+        "url": [
+          "https://mossgrabers.de"
+        ]
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-3.0-or-later"
+          }
+        }
+      ],
+      "description": "XML-Vorlagen für Ableton-Sampler-Presets (unverändert übernommen). Zusätzlich dienten die Format-Analysen des Projekts (EXS24, NN-XT) als Referenz für eigene, unabhängige Implementierungen.",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/git-moss/ConvertWithMoss"
+        }
+      ],
+      "components": [
+        {
+          "type": "file",
+          "bom-ref": "file:LICENSES/LGPL-3.0.txt",
+          "name": "LICENSES/LGPL-3.0.txt",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/export/templates/ableton/ADV-MultiSamplePart-Template.xml",
+          "name": "js/export/templates/ableton/ADV-MultiSamplePart-Template.xml",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "a93e7ea2923fc703d8fd0c39f0322211a9836a289396160ba6415fbb16d6761d"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/export/templates/ableton/ADV11-Template.xml",
+          "name": "js/export/templates/ableton/ADV11-Template.xml",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "70891d473ef8ceec09eb24238aea56ebca2019da92333849a5d69d71c6f45ee1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "platform",
+      "bom-ref": "runtime-browser",
+      "name": "Web-Browser",
+      "description": "Chromium-basiert (Chrome/Edge) empfohlen; benötigt ES-Module, AudioWorklet, Web Crypto; Web MIDI optional"
+    },
+    {
+      "type": "platform",
+      "bom-ref": "runtime-python",
+      "name": "Python 3 (nur Standardbibliothek)",
+      "description": "Nur für den lokalen Startserver serve.py"
+    },
+    {
+      "type": "framework",
+      "bom-ref": "electron",
+      "name": "Electron",
+      "version": "45.4.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Chromium + Node.js Laufzeit der Desktop-App (nur in den gebauten Apps enthalten)",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.electronjs.org"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "electron-builder",
+      "name": "electron-builder",
+      "version": "26.15.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Build-Werkzeug (nicht in der App enthalten)"
+    },
+    {
+      "type": "platform",
+      "bom-ref": "runtime-node",
+      "name": "Node.js ≥ 18 (optional)",
+      "description": "Nur für Tests und SBOM-Erzeugung, nicht zur Laufzeit"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "replicm",
+      "dependsOn": [
+        "replicm-source",
+        "convertwithmoss-ableton-templates",
+        "runtime-browser",
+        "runtime-python",
+        "electron"
+      ]
+    }
+  ]
+}
