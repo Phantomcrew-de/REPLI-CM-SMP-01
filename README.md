@@ -1,4 +1,4 @@
-# REPLI CM SMP-01 – by Phantomcrew
+# REPLI CM SMP-01
 
 REPLI CM SMP-01 ist ein automatischer Multisampler für akustische Instrumente.
 
